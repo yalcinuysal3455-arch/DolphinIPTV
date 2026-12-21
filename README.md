@@ -50,7 +50,7 @@ Tüm sürümler: [Releases sayfası](https://github.com/yalcinuysal3455-arch/Dol
 
 ## Google Play Protect uyarısı
 
-Play Store dışından kurulan uygulamalarda Play Protect "zararlı olabilir" uyarısı gösterebilir. Bunun yanlış alarm olduğunu düşünüyoruz ve Google'a itiraz ettik. 2.5 sürümü VirusTotal taramasında 60 güvenlik programının hiçbirinde sorun çıkarmadı ([tarama sonucu](https://www.virustotal.com/gui/file/5d589dc73df62b53da9e08dc130100e8047b464b2446bb496111999da7062232)). Kurmak istersen uyarıdaki "Yine de yükle" seçeneğini kullanabilirsin.
+Play Store dışından kurulan uygulamalarda Play Protect "zararlı olabilir" uyarısı gösterebilir. Bunun yanlış alarm olduğunu düşünüyoruz ve Google'a itiraz ettik. 2.6 sürümü VirusTotal taramasında 66 güvenlik programının hiçbirinde sorun çıkarmadı ([tarama sonucu](https://www.virustotal.com/gui/file/7b2baf07a9226c9c1bab8cee6952b3ded434551951f3c39e120353773d785e64)). Kurmak istersen uyarıdaki "Yine de yükle" seçeneğini kullanabilirsin.
 
 İndirdiğin dosyanın doğruluğunu kontrol etmek için:
 
