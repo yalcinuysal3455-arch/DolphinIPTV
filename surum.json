@@ -1,20 +1,21 @@
 {
   "uygulama": "Dolphin IPTV",
   "paket": "com.dolphin.iptv",
-  "surum": "2.6",
-  "surumKodu": 17,
-  "tarih": "2026-12-20",
+  "surum": "2.8",
+  "surumKodu": 19,
+  "tarih": "2026-12-24",
   "enDusukAndroid": "6.0",
-  "apk": "https://github.com/yalcinuysal3455-arch/DolphinIPTV/releases/download/v2.6/DolphinIPTV.apk",
-  "boyut": 51054670,
-  "sha256": "7b2baf07a9226c9c1bab8cee6952b3ded434551951f3c39e120353773d785e64",
+  "apk": "https://github.com/yalcinuysal3455-arch/DolphinIPTV/releases/download/v2.8/DolphinIPTV.apk",
+  "boyut": 51071052,
+  "sha256": "957560b00b5fd5fc32121facddf75c83a6c60023d4eeabeece257820d331e1f7",
   "imzaSha256": "025a7f9c2f6e6cbe286d18582b575336ccbe940ec26be95fa2759044f8903146",
   "yenilikler": [
-    "Kumanda sol menüdeyken geri tuşu ve telefonda Ana Sayfa'da geri tuşu 'Uygulamadan çıkılsın mı?' diye sorar",
-    "Canlı TV ve film izlerken ekrana dokununca saatin altında geri tuşu çıkar",
-    "Ayarlar başlığına gelince çerçevenin kendisi renk değiştirir, Ayarlara yeniden girince başlıklar kapalı gelir",
-    "Hava durumuna kumandayla gelince belli olur",
-    "İnternet hız testinde Başlat düğmesi ağ bilgisinin hemen altında",
-    "Otomatik kurulum ve ilk liste bildirimi kaldırıldı"
+    "Telefonda Ana Sayfa'da üst çubuk aşağı kaydırınca da yukarıda sabit kalır, alttaki ayarlar çarkı kaldırıldı",
+    "TV'de sol menü: logo üstte, düğmeler ortada; kumandayla gezinirken seçim hemen renklenir",
+    "Üst çubuk yeni görünümde: hafif oval köşeler, bölümler arasında ince çizgi, rengi alt menüyle aynı",
+    "İzleme ekranındaki Geri tuşu alttaki düğmelerle aynı renkte ve tema ayarıyla değişir",
+    "Hava durumu kapalıyken üst çubukta çift çizgi görünmez",
+    "Alt menü ve TV sol menüsü çerçevesiz; saydamlık ve düğme rengi Ayarlar > Tema'dan ayarlanır",
+    "İzleme ekranında görüntü ve ses bilgisi tek satırda, Dolby adları kısaltıldı"
   ]
 }
